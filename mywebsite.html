@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takshrajsinh Parmar | Professional Portfolio</title>
+    <style>
+        :root {
+            --primary: #1e272e;
+            --secondary: #3498db;
+            --accent: #d2dae2;
+            --white: #ffffff;
+            --bg-light: #f1f2f6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--white);
+            color: var(--primary);
+            line-height: 1.6;
+        }
+
+        /* FULL WIDTH NAVBAR */
+        .navbar {
+            width: 100%;
+            background: rgba(30, 39, 46, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 10%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            color: var(--white);
+            font-weight: 800;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-item {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .nav-item:hover {
+            color: var(--secondary);
+        }
+
+        /* HERO SECTION (Full Page Height) */
+        .hero {
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 10%;
+            background: linear-gradient(135deg, #1e272e 0%, #2f3640 100%);
+            color: white;
+        }
+
+        .hero-text h1 {
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .hero-text span {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            font-weight: 300;
+        }
+
+        .profile-container img {
+            width: 350px;
+            height: 350px;
+            border-radius: 30px;
+            object-fit: cover;
+            border: 10px solid rgba(255,255,255,0.1);
+            box-shadow: 20px 20px 60px rgba(0,0,0,0.3);
+        }
+
+        /* SECTION STYLING */
+        section {
+            padding: 100px 10%;
+        }
+
+        .section-light { background-color: var(--white); }
+        .section-gray { background-color: var(--bg-light); }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+
+        h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: var(--secondary);
+        }
+
+        /* CONTENT GRIDS */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .card h3 { color: var(--secondary); margin-bottom: 15px; }
+
+        /* SKILLS BARS */
+        .skill-container { max-width: 600px; }
+        .skill-item { margin-bottom: 20px; }
+        .skill-header { display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: bold; }
+        .bar-bg { background: #dfe6e9; height: 10px; border-radius: 5px; overflow: hidden; }
+        .bar-fill { height: 100%; background: var(--secondary); border-radius: 5px; }
+
+        /* CONTACT SECTION */
+        .contact-box {
+            text-align: center;
+            padding: 60px;
+            background: var(--primary);
+            color: white;
+            border-radius: 20px;
+        }
+
+        .btn-email {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 40px;
+            background: var(--secondary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-email:hover { background: #2980b9; transform: scale(1.05); }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"></div>
+        <div class="nav-links">
+            <a href="#home" class="nav-item">Home</a>
+            <a href="#education" class="nav-item">Education</a>
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#skills" class="nav-item">Skills</a>
+            <a href="#contact" class="nav-item">Contact</a>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-text">
+            <span>Hello, I'm</span>
+            <h1>Takshrajsinh<br>Parmar</h1>
+            <p style="font-size: 1.2rem; opacity: 0.8; max-width: 500px; margin-top: 20px;">
+                BSc Information Technology student at Marwadi University. I bridge the gap between complex mathematics and digital solutions.
+            </p>
+            <a href="#contact" class="btn-email" style="margin-top: 30px;">Let's Connect</a>
+        </div>
+        <div class="profile-container">
+            <img src="photo1.jpeg" alt="Takshrajsinh Parmar">
+        </div>
+    </header>
+
+    <section id="education" class="section-light">
+        <h2>Education</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>BSc Information Technology</h3>
+                <p><strong>Marwadi University</strong></p>
+                <p style="color: var(--secondary);">2022 - 2026</p>
+                <p>Specializing in web architecture and logical data modeling.</p>
+            </div>
+            <div class="card">
+                <h3>Higher Secondary School</h3>
+                <p><strong>K G Dhokaliya School</strong></p>
+                <p style="color: var(--secondary);">Graduated 2024</p>
+                <p>Science Stream focusing on Mathematics and Analytical Physics.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-gray">
+        <h2>Key Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Mathematical Modeling</h3>
+                <p>Engineering physical models to visualize complex geometric theorems and algebraic structures.</p>
+            </div>
+            <div class="card">
+                <h3>Personal Portfolio Hub</h3>
+                <p>A full-responsive, modern website developed with clean code and smooth-scroll interactivity.</p>
+            </div>
+            <div class="card">
+                <h3>Logical Data Design</h3>
+                <p>Academic research into optimizing information flow using structured database principles.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-light">
+        <h2>Technical Expertise</h2>
+        <div class="grid">
+            <div class="skill-container">
+                <div class="skill-item">
+                    <div class="skill-header"><span>Web Development (HTML/CSS)</span><span>85%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span>Physical Model Construction</span><span>95%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span>MS Office Suite</span><span>90%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span>Logical Reasoning</span><span>80%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+            </div>
+            <div>
+                <p style="margin-bottom: 20px;">My technical journey is defined by a unique combination of <b>digital development</b> and <b>physical mathematics</b>.</p>
+                <p>I focus on creating solutions that are not only functional but logically sound from the ground up.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-gray">
+        <div class="contact-box">
+            <h2>Work with me</h2>
+            <p style="margin-bottom: 20px;">Currently accepting internship opportunities and project collaborations.</p>
+            <p><strong>Location:</strong> Rajkot, Gujarat</p>
+            <p><strong>Phone:</strong> 9725481726</p>
+            <a href="mailto:takshrajsinh45@email.com" class="btn-email">Email: takshrajsinh45@email.com</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takshrajsinh Parmar. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
